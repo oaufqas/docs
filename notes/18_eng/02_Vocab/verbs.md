@@ -31,3 +31,4 @@
 - **read** — read — read (_читать_)
 - **lose** — lost — lost (_терять_)
 - **spend** — spent — spent (_тратить, проводить время_)
+- **break** — broke — broken (_сломаться_)
