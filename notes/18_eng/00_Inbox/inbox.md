@@ -20,3 +20,14 @@ revoked
 broke down
 
 unreachable
+feel
+think (think so) думать так
+look/see
+error/mistake
+fluently
+repair
+stolen
+thief
+mutual
+resolution
+Gratuitous

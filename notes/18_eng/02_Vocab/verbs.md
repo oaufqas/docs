@@ -32,3 +32,4 @@
 - **lose** — lost — lost (_терять_)
 - **spend** — spent — spent (_тратить, проводить время_)
 - **break** — broke — broken (_сломаться_)
+- **run** — ran — run (_бежать_)

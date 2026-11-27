@@ -1,11 +1,15 @@
-- #### [[http-https|Протоколы HTTP HTTPS]]
-- #### [[http-https|Протоколы SSL TLS]]
-- #### [[tcp-udp|Протоколы TCP UDP]]
-- #### [[ip-addressing|IP-адресация]]
-- #### [[dns|DNS]]
+- #### [[encapsulation|Encapsulation]]
 - #### [[network-reference-models|OSI, TCP/IP]]
+- #### [[http-https|Протоколы HTTP HTTPS]]
+- #### [[ssl-tls|Протоколы SSL TLS]]
+- #### [[dns|DNS]]
+- #### [[L4|L4-TCP/UDP]]
+- #### [[L3|L3-IPv4/IPv6/NAT]]
+- #### [[L2|L2-MAC/ARP]]
+- #### [[vlan|VLAN]]
 - #### [[wireshark|Wireshark]]
 - #### [[network-troubleshooting|Troubleshooting]]
+- #### [[interfaces|Network interfaces]]
 
 #### Определения терминов:
 
