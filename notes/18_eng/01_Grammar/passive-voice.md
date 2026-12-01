@@ -18,8 +18,6 @@
 | **Past Simple**        | **was / were** + V3          | _Columbus **discovered** America in 1492._  <br>(Колумб открыл Америку в 1492 году). | _America **was discovered** in 1492._  <br>(Америка была открыта в 1492 году). |
 | **Present Perfect**    | **have / has been** + V3     | _Someone **has stolen** my bike._  <br>(Кто-то украл мой велосипед).                 | _My bike **has been stolen**._  <br>(Мой велосипед украден).                   |
 
----
-
 >Когда используется Passive Voice
 
 - **Исполнитель неизвестен.** _My car was stolen last night._ (Мою машину угнали прошлой ночью — мы не знаем, кто это сделал).

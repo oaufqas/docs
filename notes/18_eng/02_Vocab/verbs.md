@@ -33,3 +33,7 @@
 - **spend** — spent — spent (_тратить, проводить время_)
 - **break** — broke — broken (_сломаться_)
 - **run** — ran — run (_бежать_)
+- **build** — built — built (_строить_)
+- **steal** — stole — stolen (_украсть_)
+- **send** — sent — sent (_отправить_)
+- **fly** — flew — flown (_летать_)

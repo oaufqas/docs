@@ -15,7 +15,7 @@ My personal DevOps knowledge base. It contains notes, cheat sheets, and useful r
 - [Monitoring (Prometheus, Grafana, Victoriametrics, Zabbix, Logging)](notes/11_monitoring/Teory.md)
 - [Clouds (Yandex, AWS)](./notes/12_clouds/Teory)
 - [Theory (DevOps, SRE)](./notes/13_theory/interview-questions)
-- [Cryptography](blockchain.md)
+- [Cryptography](notes/14_cryptography-cryptocurrency/Theory.md)
 - [Programming](notes/15_programming/Theory.md)
 - [Git](notes/16_git/Theory.md)
 - [AI](notes/17_ai/Theory)
