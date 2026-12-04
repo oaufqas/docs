@@ -3,7 +3,7 @@
 - ### [[inodes-links|Inode, links]]
 - ### [[file-descriptors|File descriptors, i/o operators]]
 - ### [[processes-jobs|Processes, jobs]]
-- ### [[system-calls_signals|System calls, signals]]
+- ### [[sycalls-signals|System calls, signals]]
 - ### [[threads|Threads]]
 - ### [[virtual-memory|Virtual memory]]
 - ### [[environments_variables|Environment variables]]
@@ -242,7 +242,7 @@ Ctrl+R - поиск в истории командного интерпрета�
 | **User space**   | Приложения, библиотеки | Ограниченный доступ (через syscalls) |
 
 ##### System Calls (Системные вызовы) & Library trace
-Мост между пользовательскими программами и ядром. [[system-calls_signals|Подробнее]]
+Мост между пользовательскими программами и ядром. [[sycalls-signals|Подробнее]]
 
 Посмотреть системные вызовы процесса:
 ```bash

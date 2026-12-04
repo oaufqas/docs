@@ -101,11 +101,11 @@
 | shattered      | Разбитый                | Shattered cup (Разбитая чашка)                                                                                                        |
 | breathe        | Дышать                  | I am breathing (Я дышу)                                                                                                               |
 | shape          | Форма                   | Shaped like you (Похожий на тебя/Сформированный как ты)                                                                               |
-| bleed          | Кровоточить             |                                                                                                                                       |
-| wound          | Ранить/Рана             | I hurt my leg (Я повредил ногу)                                                                                                       |
-| hurt           | Повредить               |                                                                                                                                       |
+| bleed          | Кровоточить             | Your name is all that's bleeding (Твое имя единственное, что кровоточит)                                                              |
+| wound          | Ранить/Рана             | _The wound is **bleeding**._ (Рана кровоточит.)                                                                                       |
+| hurt           | Повредить               | I hurt my leg (Я повредил ногу)                                                                                                       |
 | fall           | Падать                  | Falling through (Проваливаться)                                                                                                       |
-| through        | Через                   |                                                                                                                                       |
+| through        | Через                   | I'm reaching through the night (Я тянусь через ночь)                                                                                  |
 | wraps          | Обертка/Роллы           | The darkness wraps around me (Тьма окутывает меня)                                                                                    |
 | darkness       | Тьма                    | The darkness wraps around me (Тьма окутывает меня)                                                                                    |
 | promise        | Обещать                 | I promise you (Я обещаю тебе)                                                                                                         |
@@ -114,14 +114,41 @@
 | despite        | Несмотря/Вопреки        | It's pulling me back despite (Это тянет меня назад вопреки всему)                                                                     |
 | matter         | Иметь значение          | No matter what i do (Что бы я ни делал)                                                                                               |
 | hold           | Держаться               | Hold on (Подожди)                                                                                                                     |
-| emit           | Излучать                |                                                                                                                                       |
-| invoke         | Призывать               |                                                                                                                                       |
-| capture        | Приз/Захватывать        |                                                                                                                                       |
-| came           | Пришел                  |                                                                                                                                       |
-| arrive         | Прибывать               |                                                                                                                                       |
+| emit           | Излучать                | _The service **emits** metrics every 10 seconds._ (Сервис испускает метрики каждые 10 секунд.)                                        |
+| invoke         | Призывать               | _**Invoke** the function with two arguments._ (Вызови функцию с двумя аргументами.)                                                   |
+| capture        | Приз/Захватывать        | _The tool **captures** network packets._ (Инструмент захватывает сетевые пакеты.)                                                     |
+| came           | Пришел                  | _He **came** to the meeting late._ (Он пришёл на встречу поздно.)                                                                     |
+| arrive         | Прибывать               | _The packet **arrived** at the server._ (Пакет прибыл на сервер.)                                                                     |
 | likely         | Вероятно/Возможно       | This is most likely (Вероятнее всего)                                                                                                 |
-| cause          | Причина/Вызывать        | It caused by the lake of administrative privileges (Это вызвано отстутствием привилегий)                                              |
+| cause          | Причина/Вызывать        | It caused by the lack of administrative privileges (Это вызвано отстутствием привилегий)                                              |
 | associated     | Связанный               | Associated with your user acc (Связанный с вашим аккаунтом)                                                                           |
+| just           | Как раз/Только что      | Lived just where (Жил как раз там, где...)                                                                                            |
+| dip            | Окунать                 | Dipped down (Спуститься)                                                                                                              |
+| traversed      | Пересекать              | _The request **traversed** three services._ (Запрос прошёл через три сервиса.)                                                        |
+| brook          | Ручей                   | _The **brook** flows through the woods._ (Ручей течёт через лес.)                                                                     |
+| source         | Источник                | _The **source** of the error is in the config._ (Источник ошибки — в конфиге.)                                                        |
+| away back      | Где-то далеко           | The source of brook is away back in the woods (Источник ручья где то далеко в деревьях)                                               |
+| reach          | Достигать               | _The request **reached** the gateway._ (Запрос достиг шлюза.)                                                                         |
+| reachable      | Достижимый              | _The host is **reachable** via ping._ (Хост достижим через ping.)                                                                     |
+| brief          | Краткий                 | _A **brief** summary of the changes._ (Краткое описание изменений.)                                                                   |
+| verity         | Истина                  | Verity amazing (Истинно удивительно)                                                                                                  |
+| couple         | Пара                    | _A **couple** of tests failed._ (Пара тестов упала.)                                                                                  |
+| appear         | Появляться              | Disappear (Исчезнуть)                                                                                                                 |
+| break-up       | Разрыв/Расстование      | All the pain of his last break-up disappeared (Боль о его прошлом расставании исчезла)                                                |
+| doubts         | Сомнения                | All his doubts about love had gone (Все его сомнения насчет любви ушли)                                                               |
+| fear           | Страх                   | All his fears had gone (Все его страхи ушли)                                                                                          |
+| brave          | Храбрый                 | _A **brave** decision._ (Смелое решение.)                                                                                             |
+| flat           | Квартира/Плоский        | I live in a flat (Я живу в квартире)                                                                                                  |
+| excite         | Волнующий               | _The news **excited** the team._ (Новость взволновала команду.)\|                                                                     |
+| eventually     | В конце концов          |                                                                                                                                       |
+| wish           | Хотеть                  | You may wish (Возможно, вы захотите)                                                                                                  |
+| perhaps        | Возможно                | Perhaps the quickest check to see (Возможно быстрейший способ проверить...)                                                           |
+| quick          | Быстрый                 | Perhaps the quickest check to see (Возможно быстрейший способ проверить...)                                                           |
+| whether        | Ли                      | Check to see whether code is supported (Проверить, поддерживается ли код)                                                             |
+| due to         | Из-за                   |                                                                                                                                       |
+| occur          | Происходить             | _An error **occurs** when the server is overloaded._ (Ошибка возникает, когда сервер перегружен.)                                     |
+| cause          | Вызывать                | _A memory leak **causes** the crash._ (Утечка памяти вызывает падение.)                                                               |
+| affect         | Влиять                  | _Latency **affects** user experience._ (Задержка влияет на пользовательский опыт.)                                                    |
 
 
 
