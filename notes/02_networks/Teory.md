@@ -10,7 +10,7 @@
 - #### [[vlan|VLAN]]
 - #### [[wireshark|Wireshark]]
 - #### [[dynamic-routing-protocols|Dynamic routing BGP/OSPF/RIP]]
-- #### [[interfaces|Network interfaces]]
+- #### [[notes/02_networks/linux|Realization in linux]]
 
 #### Определения терминов:
 

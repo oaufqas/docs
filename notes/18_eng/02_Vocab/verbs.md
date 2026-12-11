@@ -38,3 +38,4 @@
 - **send** — sent — sent (_отправить_)
 - **fly** — flew — flown (_летать_)
 - **hold** — held — held (_держать_)
+- **forget** — forgot — forgotten (_забывать_)
