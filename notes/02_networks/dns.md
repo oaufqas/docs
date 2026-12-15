@@ -39,8 +39,8 @@
 
 >Утилиты для диагностики
 
-- **[[notes/1_linux/networking#**DNS-запросы (dig, nslookup)**|nslookup]]** – простой запрос
-- **[[notes/1_linux/networking#**DNS-запросы (dig, nslookup)**|dig]]** – подробный вывод
+- **[[notes/01_linux/networking#**DNS-запросы (dig, nslookup)**|nslookup]]** – простой запрос
+- **[[notes/01_linux/networking#**DNS-запросы (dig, nslookup)**|dig]]** – подробный вывод
 
 #### Создание своего DNS-резолвера:
 

@@ -11,12 +11,13 @@
 
 Чтобы переделать активное предложение в пассивное, нужно поставить глагол **to be** в то же время, в котором стоял глагол в активе:
 
-| Время                  | Формула Passive              | Пример в Active (Актив)                                                              | Пример в Passive (Пассив)                                                      |
-| ---------------------- | ---------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
-| **Present Simple**     | **am / is / are** + V3       | _People **speak** English everywhere._  <br>(Люди говорят на английском везде).      | _English **is spoken** everywhere._  <br>(На английском говорят везде).        |
-| **Present Continuous** | **am / is / are being** + V3 | _They **are repairing** the road now._  <br>(Они ремонтируют дорогу сейчас).         | _The road **is being repaired** now._  <br>(Дорога ремонтируется сейчас).      |
-| **Past Simple**        | **was / were** + V3          | _Columbus **discovered** America in 1492._  <br>(Колумб открыл Америку в 1492 году). | _America **was discovered** in 1492._  <br>(Америка была открыта в 1492 году). |
-| **Present Perfect**    | **have / has been** + V3     | _Someone **has stolen** my bike._  <br>(Кто-то украл мой велосипед).                 | _My bike **has been stolen**._  <br>(Мой велосипед украден).                   |
+| Время                  | Формула Passive              | Пример в Active (Актив)                                                              | Пример в Passive (Пассив)                                                                           |
+| ---------------------- | ---------------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| **Present Simple**     | **am / is / are** + V3       | _People **speak** English everywhere._  <br>(Люди говорят на английском везде).      | _English **is spoken** everywhere._  <br>(На английском говорят везде).                             |
+| **Present Continuous** | **am / is / are being** + V3 | _They **are repairing** the road now._  <br>(Они ремонтируют дорогу сейчас).         | _The road **is being repaired** now._  <br>(Дорога ремонтируется сейчас).                           |
+| **Past Simple**        | **was / were** + V3          | _Columbus **discovered** America in 1492._  <br>(Колумб открыл Америку в 1492 году). | _America **was discovered** in 1492._  <br>(Америка была открыта в 1492 году).                      |
+| **Present Perfect**    | **have / has been** + V3     | _Someone **has stolen** my bike._  <br>(Кто-то украл мой велосипед).                 | _My bike **has been stolen**._  <br>(Мой велосипед украден).                                        |
+| **Future Simple**      | **will be** + V3             | _The report **will be finished** tomorrow._ (Отчет будет закончен завтра).           | _This package **will be delivered** next week._ (Эта посылка будет доставлена на следующей неделе). |
 
 >Когда используется Passive Voice
 

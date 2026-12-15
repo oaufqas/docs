@@ -39,3 +39,6 @@
 - **fly** — flew — flown (_летать_)
 - **hold** — held — held (_держать_)
 - **forget** — forgot — forgotten (_забывать_)
+- **sell** — sell — sell (_продавать_)
+- **sleep** — slept — slept (_спать_)
+- **drive** — drove — driven (_вести машину_)

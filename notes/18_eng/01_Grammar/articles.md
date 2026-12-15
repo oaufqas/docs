@@ -166,3 +166,5 @@
 
 **He doesn't eat meat because he is a vegetarian, so he ordered a salad ~~at~~ for dinner.**
 - «На ужин / на завтрак / на обед» всегда переводится предлогом **for**: **for dinner** (_for breakfast, for lunch_).
+
+**Wait here, ==🔴before i don't== return.** — _Wait here **==🟢until== I return**._ _Before I don't return_ — неверно: _before_ = «до того как», а нужно _until_ = «пока не». И _don't_ не ставится: _until I return_ (Present Simple).

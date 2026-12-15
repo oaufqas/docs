@@ -26,7 +26,7 @@ kubectl version --client
 
 ---
 
-#### Kubernetes the hard way
+### Kubernetes the hard way
 
 - Настройка инфры
 - Настройка виртуалок

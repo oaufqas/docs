@@ -71,3 +71,5 @@ the team ==🔴are== migrating — _The team_ в британском англи
 We ==🔴have== dinner with our grandparents this Saturday at 7 PM. Everything is booked. — ==🟢are having== Для запланированных действий в ближайшем будущем, о которых уже есть договоренность (например, встреча с другом или визит к врачу), используется **Present Continuous** (_I am meeting him tomorrow_), а не Present Simple.
 
 Stop making noise! You ==🔴always play== music too loudly when I'm trying to study. — ==🟢are always playing==. Хотя слово _always_ обычно указывает на Present Simple, для выражения раздражения или недовольства чьей-то постоянной привычкой используется **Present Continuous** (_He is always losing his keys!_)
+
+What ==🔴do== you ==🔴do== this weekend? — нужно **Present Continuous**: _What **are** you **doing** this weekend?_ Вопрос о планах на выходные — это договорённость/план, не регулярное действие. _What do you do?_ = «Чем ты занимаешься (вообще, по жизни)?»

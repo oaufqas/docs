@@ -33,7 +33,7 @@ _My friend **doesn't like** coffee, he **always drinks** green tea._ (Мой д�
         - _What do you do?_ — I study
 
 
-Глагол _[[verbs|to be (быть, являться)]]_ не требует вспомогательных слов do/does, а меняется по лицам: 
+>Глагол _[[verbs|to be (быть, являться)]]_ не требует вспомогательных слов do/does, а меняется по лицам: 
 
 | Местоимение       | Форма to be | Пример            |
 | ----------------- | ----------- | ----------------- |
@@ -41,7 +41,7 @@ _My friend **doesn't like** coffee, he **always drinks** green tea._ (Мой д�
 | **He, she, it**   | **is**      | _He is at home._  |
 | **You, we, they** | **are**     | _They are happy._ |
 
-Показывают регулярность действий:
+>Показывают регулярность действий:
 - _always_ (всегда)
 - _usually_ (обычно)
 - _often_ (часто)

@@ -13,7 +13,7 @@ _I am very tired because I **have been working** in the garden all day._ (Я о�
 
 ### Образование времени
 
-Для построения нужна связка из трех элементов: **have / has** + **been** + смысловой глагол с окончанием **-ing**.
+Для построения нужна связка из трех элементов: **have / has** + ==**been**== + смысловой глагол с окончанием **-ing**.
 
 |Тип предложения|Формула|Примеры|
 |---|---|---|
@@ -50,3 +50,8 @@ _(Примечание: В Present Perfect Continuous также **не быва
 |**Пример 1 (Книга)**|_I **have read** 50 pages today._  <br>(Я прочитал 50 страниц — важен итог/количество).|_I **have been reading** for two hours._  <br>(Я читаю уже два часа — важен процесс и время).|
 |**Пример 2 (Ремонт)**|_They **have painted** the room._  <br>(Они покрасили комнату — ремонт закончен, стены сухие).|_They **have been painting** the room._  <br>(Они красили комнату — она еще не готова или они все в краске).|
 
+---
+
+#### Ошибки и объяснения
+
+**I have finding my keys уже полчаса.** — ❌ _have finding_ → _have **been looking for**_ (Continuous). _Искать_ = _look for_, не _find_ (_find_ = «найти», результат). _уже полчаса_ → _for half an hour_. Правильно: _I have been looking for my keys for half an hour._
