@@ -31,7 +31,7 @@ apk search term         # Поиск
 ```
 
 
-```
+```bash
 rpm -i pkg_program.rpm # Устанавливает пакет rpm (CentOS, RHEL…)
 rpm -e pkg_name # Удаляет пакет rpm (CentOS, RHEL…)
 dnf install pkg_name # Устанавливает пакет с помощью dnf из репозитория. Ранее использовался YUM, но недавно YUM был заменен на DNF. (CentOS, RHEL…)

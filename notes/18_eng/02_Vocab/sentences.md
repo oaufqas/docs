@@ -22,4 +22,13 @@ Millions **of** smartphones are produced every year by this company.
 We haven't sent all **the** invitations to **the** party yet.
 All **the** invitations to **the** party haven't been sent yet.
 
-this is most likely caused by the lake of administrative privileges associated with your user account 
+this is most likely caused by the lake of administrative privileges associated with your user account
+
+
+==🔴i have been waiting you== — i have been waiting ==🟢for== you for half an hour.
+==🔴be late in the train== — be late ==🟢for== the train
+take ==a== taxi
+Have you ==ever== been to italy?
+i met a friend in a cafe yesterday.
+we are moving to a new flat opposite the park next month.
+Don't worry, I will lend you some money, and the bill can be paid by card

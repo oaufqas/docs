@@ -198,7 +198,36 @@
 | same           | такой же                              | _We wear the **same** size._ (Мы носим один и тот же размер.) / _It's the **same** thing._                                                      |
 | aunt           | тетя                                  | _My **aunt** lives in the suburbs._ (Моя тётя живёт в пригороде.) / _I visited my **aunt** on Saturday._                                        |
 | uncle          | дядя                                  | _My **uncle** works at the warehouse._ (Мой дядя работает на складе.)                                                                           |
-
+| pleasure       | удовольствие                          |                                                                                                                                                 |
+| sign           | знак/подписывать                      | Signed (подписанный)                                                                                                                            |
+| parcel         | посылка                               |                                                                                                                                                 |
+| fog            | туман                                 |                                                                                                                                                 |
+| mud            | грязь                                 |                                                                                                                                                 |
+| shoe           | ботинок/обувь                         |                                                                                                                                                 |
+| flood          | наводнение                            |                                                                                                                                                 |
+| silence        | молчание/безмолвие                    |                                                                                                                                                 |
+| survey         | опрос                                 |                                                                                                                                                 |
+| glow           | светиться                             |                                                                                                                                                 |
+| dawn           | рассвет                               | The dawn of infinite possibility (Рассвет бесконечных возможностей)                                                                             |
+| possibility    | возможности                           | The dawn of infinite possibility (Рассвет бесконечных возможностей)                                                                             |
+| one per line   | по одному на строку                   |                                                                                                                                                 |
+| resort         | надежда                               | Gateway of last resort (Маршрут последней надежды)                                                                                              |
+| bit            | немного/кусочек                       | Today he feels a bit sick (Сегодня он выглядит немного больным)                                                                                 |
+| sick           | больной                               | Today he feels a bit sick (Сегодня он выглядит немного больным)                                                                                 |
+| covered        | покрытый/испачканный                  | Why are your clothes covered in paint? (Почему твоя одежда испачкана в краске?)                                                                 |
+| then           | затем/тогда                           |                                                                                                                                                 |
+| wide           | широкий/подробный                     | get po -o wide (покажи поды подробно)                                                                                                           |
+| bank           | берег                                 |                                                                                                                                                 |
+| lend           | одалживать                            | Don't worry, I will lend you some money, (Не волнуйся, я одолжу тебе немного денег)                                                             |
+| bill           | счет                                  | and the bill can be paid by card anyway (И все равно счет можно оплатить картой)                                                                |
+| entrance       | вход                                  | Entrance to the metro (Вход в метро)                                                                                                            |
+| abbreviated    | сокращенный                           |                                                                                                                                                 |
+| bakery         | пекарня                               |                                                                                                                                                 |
+| bake           | печь                                  |                                                                                                                                                 |
+| flour          | мука                                  | Your hans are covered in flour (Твои руки в муке)                                                                                               |
+| east           | восток                                | The sun rises in the east and sets in the west. (Солнце поднимается на востоке и заходит на западе)                                             |
+| west           | запад                                 | The sun rises in the east and sets in the west. (Солнце поднимается на востоке и заходит на западе)                                             |
+| classmates     |                                       |                                                                                                                                                 |
 
 
 С днями недели всегда исползуется предлог `on`:

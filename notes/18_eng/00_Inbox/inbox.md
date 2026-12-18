@@ -10,14 +10,3 @@ might - вежливое предложение, вероятность 30% he m
 may - разрешение, вероятность 50% it may rain
 would - вежливая просьба, привычка в прошлом, бы i would like some coffe.
 ought to - следует, совет  you ought to apologize (тебе следовало бы извиниться)
-
-pleasure - удовольствие
-sign - знак/подписать signed подписанный
-parcel - посылка
-fog - туман
-mud - грязь
-shoe - ботинок/обувь
-flood - наводнение
-silence - молчание/безмолвие
-survey - опрос 
-glow - светиться
