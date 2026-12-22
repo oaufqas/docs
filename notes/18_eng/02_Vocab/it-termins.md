@@ -54,3 +54,10 @@
 | consume                | потреблять                    | _The service **consumes** too much memory._ (Сервис потребляет слишком много памяти.)                |
 | excessive              | излишний                      | _**Excessive** network connections caused the crash._ (Излишние сетевые соединения вызвали падение.) |
 | expected               | ожидаемый                     | Unexpected input (Непредвиденный ввод)                                                               |
+| trigger                | активировать                  | Trigger a hook (Активировать обработчик)                                                             |
+| emit                   | генерировать                  | Emit metrics (Генерировать метрики)                                                                  |
+| allocate               | распределять/выделить память  |                                                                                                      |
+| deallocate             | освободить память             |                                                                                                      |
+| acquire                | получить                      |                                                                                                      |
+| maintain               | поддерживать/сохранять        |                                                                                                      |
+| measure                | измерять                      |                                                                                                      |

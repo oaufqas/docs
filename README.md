@@ -19,3 +19,5 @@ My personal DevOps knowledge base. It contains notes, cheat sheets, and useful r
 - [Programming](notes/15_programming/Theory.md)
 - [Git](notes/16_git/Theory.md)
 - [AI](notes/17_ai/Theory)
+- [English](notes/18_eng/Theory)
+- [Math](notes/19_math/Theory)

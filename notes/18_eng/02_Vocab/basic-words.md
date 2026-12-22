@@ -49,7 +49,7 @@
 | configure      | настроить                             | _**Configure** the server._ (Настрой сервер.)                                                                                                   |
 | parse          | разбирать                             | _**Parse** the config file._ (Разбери конфиг.)                                                                                                  |
 | behavior       | поведение                             | _The system's **behavior** is unpredictable._ (Поведение системы непредсказуемо.)                                                               |
-| whatever       | что бы ни/любой                       | _Do **whatever** you need._ (Делай, что нужно.)                                                                                                 |
+| whatever       | что бы ни/любой/что нибудь            | _Do **whatever** you need._ (Делай, что нужно.)                                                                                                 |
 | may            | может                                 | _It **may** fail._ (Это может упасть.)                                                                                                          |
 | same           | такой же                              | Same uses (Те же варианты использования)                                                                                                        |
 | would          | бы                                    | _I **would** fix it later._ (Я бы починил это позже.)                                                                                           |
@@ -113,7 +113,7 @@
 | despite        | несмотря/вопреки                      | It's pulling me back despite (Это тянет меня назад вопреки всему)                                                                               |
 | matter         | иметь значение                        | No matter what i do (Что бы я ни делал)                                                                                                         |
 | hold           | держаться                             | Hold on (Подожди)                                                                                                                               |
-| emit           | излучать                              | _The service **emits** metrics every 10 seconds._ (Сервис испускает метрики каждые 10 секунд.)                                                  |
+| emit           | излучать/генерировать                 | _The service **emits** metrics every 10 seconds._ (Сервис генерирует метрики каждые 10 секунд.)                                                 |
 | invoke         | призывать                             | _**Invoke** the function with two arguments._ (Вызови функцию с двумя аргументами.)                                                             |
 | capture        | приз/захватывать                      | _The tool **captures** network packets._ (Инструмент захватывает сетевые пакеты.)                                                               |
 | came           | пришел                                | _He **came** to the meeting late._ (Он пришёл на встречу поздно.)                                                                               |
@@ -173,7 +173,7 @@
 | eventually     | В конце концов                        | _**Eventually**, we found the house._ (В конце концов мы нашли дом.) / _He **eventually** agreed._                                              |
 | due to         | Из-за                                 | _The train was late **due to** the weather._ (Поезд опоздал из-за погоды.) / _The flight was cancelled **due to** fog._                         |
 | be late        | опаздывать                            | _Don't **be late** for dinner._ (Не опаздывай к ужину.) / _I **was late** for work_                                                             |
-| apologize      | извиняться                            | you ought to apologize (тебе следовало бы извиниться)                                                                                           |
+| apologize      | извиняться                            | You ought to apologize to him (тебе следовало бы извиниться перед ним)                                                                          |
 | early          | рано                                  | _I woke up **early** today._ (Я проснулся рано сегодня.) / _Don't come too **early**._                                                          |
 | earn           | получать/зарабатывать                 | _She **earns** a good salary._ (Она зарабатывает хорошую зарплату.) / _He **earned** respect._                                                  |
 | expels         | выдворяет/выталкивает                 | _The school **expels** students who break the rules._ (Школа исключает студентов, которые нарушают правила.) / _The system **expels** the air._ |
@@ -181,7 +181,7 @@
 | deal           | сделка/наносить                       | _We made a **deal**._ (Мы заключили сделку.) / Deal damage (наносить урон)                                                                      |
 | affected       | затронутый                            | _The area was **affected** by the flood._ (Район был затронут наводнением.) / _Many people were **affected**._                                  |
 | manifest       | проявлять                             | _His anger **manifested** itself in silence._ (Его гнев проявился в молчании.) / _The symptoms **manifest** slowly._                            |
-| allies         | союзники                              | _They are our **allies**._ (Они наши союзники.) / _The two countries became **allies**._\|                                                      |
+| allies         | союзники                              | _They are our **allies**._ (Они наши союзники.) / _The two countries became **allies**._                                                        |
 | nearby         | неподалеку                            | _There is a shop **nearby**._ (Неподалёку есть магазин.) / _I live **nearby**._                                                                 |
 | around         | вокруг                                | around the world (вокруг мира)                                                                                                                  |
 | grabbing       | захват                                | _He was **grabbing** his bag and left._ (Он схватил сумку и ушёл.) / _**Grabbing** a coffee on the way._ (Взять кофе по пути.)                  |
@@ -213,7 +213,7 @@
 | one per line   | по одному на строку                   |                                                                                                                                                 |
 | resort         | надежда                               | Gateway of last resort (Маршрут последней надежды)                                                                                              |
 | bit            | немного/кусочек                       | Today he feels a bit sick (Сегодня он выглядит немного больным)                                                                                 |
-| sick           | больной                               | Today he feels a bit sick (Сегодня он выглядит немного больным)                                                                                 |
+| sick           | больной                               | She got sick (Она заболела)                                                                                                                     |
 | covered        | покрытый/испачканный                  | Why are your clothes covered in paint? (Почему твоя одежда испачкана в краске?)                                                                 |
 | then           | затем/тогда                           |                                                                                                                                                 |
 | wide           | широкий/подробный                     | get po -o wide (покажи поды подробно)                                                                                                           |
@@ -228,6 +228,63 @@
 | east           | восток                                | The sun rises in the east and sets in the west. (Солнце поднимается на востоке и заходит на западе)                                             |
 | west           | запад                                 | The sun rises in the east and sets in the west. (Солнце поднимается на востоке и заходит на западе)                                             |
 | classmates     |                                       |                                                                                                                                                 |
+| however        | однако/впрочем                        |                                                                                                                                                 |
+| probability    | вероятность                           |                                                                                                                                                 |
+| topic          | тема                                  |                                                                                                                                                 |
+| once           | однажды                               | Are you gonna leave me once again? (Ты собираешься бросить меня однажды снова)                                                                  |
+| deserve        | заслуживать                           | I know what i deserve (Я знаю что я заслуживаю)                                                                                                 |
+| anymore        | больше (не)                           |                                                                                                                                                 |
+| swear          | ругаться/клясться                     | You swear that you still care for me (Ты клянешься что все еще будешь заботиться обо мне)                                                       |
+| dare           | осмелиться                            |                                                                                                                                                 |
+| oblivion       | забвение/забывчивость                 |                                                                                                                                                 |
+| straight       | прямо                                 | Always looking straight (Всегда смотрю прямо)                                                                                                   |
+| couting        | подсчитывание                         | Thinking, couting all the hourse you wait (Думаю, подсчитываю все часы, что ты ждешь)                                                           |
+| jerk           | придурок                              | And no, i'm not a jerk (И нет, я не идиот)                                                                                                      |
+| tought         | стойкий                               | You know it's good to be tough like me (Ты знаешь, это хорошо быть стойким как я)                                                               |
+| holiday        | выходной                              |                                                                                                                                                 |
+| less           | без/меньше                            |                                                                                                                                                 |
+| wire           | провод                                | Wireless (Безпроводной)                                                                                                                         |
+| sorrow         | печаль                                | The sea of sorrow (Море печали)                                                                                                                 |
+| belt           | пояс                                  | Seatbelt (Ремень безопасности)                                                                                                                  |
+| eclipse        | затмение                              |                                                                                                                                                 |
+| midnight       | полночь                               |                                                                                                                                                 |
+| rest           | отдых                                 |                                                                                                                                                 |
+| some           | немного                               | Some money, some bread, some milk                                                                                                               |
+| grow           | расти                                 | When I grow up (Когда я вырасту)                                                                                                                |
+| bear           | иметь/медведь                         | Bear in mind (Имейте в виду)                                                                                                                    |
+| pillow         | подушка                               | Pillow fort (Крепость из подушек)                                                                                                               |
+| pretend        | притворяться                          |                                                                                                                                                 |
+| bounce         | подпрыгивать/отскакивать              |                                                                                                                                                 |
+| stuck          | застрять                              |                                                                                                                                                 |
+| wiggles        | покачивания/ерзание                   |                                                                                                                                                 |
+| dress          | одеваться                             |                                                                                                                                                 |
+| brought        | приносить                             |                                                                                                                                                 |
+| marvel         | чудо                                  | Marvelous (Чудесный)                                                                                                                            |
+| canvas         | холст                                 |                                                                                                                                                 |
+| messy          | неряшливый                            |                                                                                                                                                 |
+| unfortunately  | к сожалению                           |                                                                                                                                                 |
+| pure           | чистый                                | Pure snow (чистый снег)                                                                                                                         |
+| prevent        | предотвращать                         |                                                                                                                                                 |
+| residing       | находящийся                           |                                                                                                                                                 |
+| approach       | подход                                | The pedagogic approach (Подход в обучении)                                                                                                      |
+| as usual       | как обычно                            |                                                                                                                                                 |
+| particular     | особенно/в частности                  | Particular emphasis (Особое внимание)                                                                                                           |
+| confront       | столкнемся                            |                                                                                                                                                 |
+| reliably       | надежно                               | Two entities can communicate reliably (Два объекта могут надежно обмениваться информацией)                                                      |
+| medium         | канал/носитель/середина               | Over a medium thet may lose and corrupt data (Поверх канала, который может потерять или искозить данные)                                        |
+| complicated    | сложный                               | A series of increasingly complicated scenarious (Серия постепенно усложняющихся событий)                                                        |
+| embodied       | воплощенный                           |                                                                                                                                                 |
+| consequences   | последствия                           | The causes and consequences (Причины и последствия)                                                                                             |
+| obtaining      | получение                             |                                                                                                                                                 |
+| congestion     | перегрузка                            | Congestion control (Управление перегрузкой)                                                                                                     |
+| notion         | понятие                               |                                                                                                                                                 |
+| possibly       | возможно                              |                                                                                                                                                 |
+| note           | отметка/заметка                       | It's important to note (Важно отметить)                                                                                                         |
+| recall         | вспомнить                             |                                                                                                                                                 |
+| whereas        | в то время как                        |                                                                                                                                                 |
+| distinction    | разница                               |                                                                                                                                                 |
+| subtle         | тонкая                                | Distinction is subtle but important (Разница тонкая, но важная)                                                                                 |
+| brew           | варить                                | While the tea is brewing (Пока чай заваривается)                                                                                                |
 
 
 С днями недели всегда исползуется предлог `on`:

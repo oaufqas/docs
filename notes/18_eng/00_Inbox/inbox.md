@@ -1,12 +1,16 @@
-_execute a command, trigger a hook, emit metrics, capture packets_
-_configure, initialize, validate, serialize, deserialize, parse, allocate, deallocate, acquire, release_.
-_container, image, volume, network, namespace, cgroup, syscall, tracepoint, probe, hook_.
-_maintain, monitor, track, measure, analyze, process, handle, manage, control, operate_.
+overslept/oversleep - проспал/просыпаю because I overslept
+glasses - очки
+cuisine - кухня (итальянская)
+tried - провобовал try - пробовать
+catch - ловить
+to visit - навестить
+village - деревня
+pass an exam - сдать экзамен
 
-shall - предложение помощи shall i open the window?
-should - совет, рекомендация you should see a doctor
-could - вежливая просьба, вероятность 50% could you help me?
-might - вежливое предложение, вероятность 30% he might be at home
-may - разрешение, вероятность 50% it may rain
-would - вежливая просьба, привычка в прошлом, бы i would like some coffe.
-ought to - следует, совет  you ought to apologize (тебе следовало бы извиниться)
+_What are you doing **this weekend**?_
+_The book that you **gave me is** very interesting._
+
+cozy - уютный
+
+let - позволять let it happen пусть это случится
+serenity - спокойствие

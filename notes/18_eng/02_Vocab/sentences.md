@@ -32,3 +32,22 @@ Have you ==ever== been to italy?
 i met a friend in a cafe yesterday.
 we are moving to a new flat opposite the park next month.
 Don't worry, I will lend you some money, and the bill can be paid by card
+
+wan't you tell me? - не хочешь расказать мне?
+it's my point of view - это моя точка зрения
+what do you think I should do? - что мне делать?
+on the way home - по пути домой
+we have run out of bread - у нас закончился хлеб
+sorry, could you tell me the time? - извините, подскажите сколько сейчас время?
+we used to live in a little flat before, now we have a house - раньше мы жили в маленькой квартире, сейчас у нас есть дом
+you needn't worry, everything well be ok - тебе не нужно волноваться, все будет хорошо
+this bug had to be fixed yesterday, but it hasn't been fixed yet - этот баг должен был быть исправлен вчера, но он до сих пор не исправлен
+you must complete this form - it's required - ты должен завершить эту форму, это обязательно
+you ought to tell her the truth, she will find it out anyway - ты должен сказать ей правду, она все равно узнает
+how two entities can communicate reliably over a medium that may lose and corrupt data - как 2 объекта могут надежно обмениваться информацией по верх канала, который может терять или искажать данные
+a series of increasingly complicated scenarious - серия постепенно усложняющихся сценариев
+
+
+Cause when you're running by yourself - ведь когда ты бежишь в одиночку
+It's hard to find someone to hold your hand - сложно найти кого то, кто возьмет тебя за руку
+You know it's good to be tough like me - ты знаешь это хорошо быть стойким - как я
