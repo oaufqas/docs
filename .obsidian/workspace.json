@@ -29,12 +29,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/19_math/1_school-base/abbreviated-multiplication-formulas.md",
+                "file": "notes/19_math/1_school-base/powers-arithmetic-roots.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "abbreviated-multiplication-formulas"
+              "title": "powers-arithmetic-roots"
             }
           }
         ],
@@ -204,11 +207,20 @@
   },
   "active": "347b059935d26cdc",
   "lastOpenFiles": [
-    "notes/19_math/1_school-base/powers-arithmetic-roots.md",
-    "notes/19_math/1_school-base/abbreviated-multiplication-formulas.md",
-    "notes/18_eng/00_Inbox/inbox.md",
     "notes/19_math/1_school-base/fractions.md",
+    "notes/19_math/1_school-base/abbreviated-multiplication-formulas.md",
+    "notes/19_math/Theory.md",
+    "notes/02_networks/linux.md",
+    "notes/02_networks/L4.md",
+    "images/Pasted image 20261223210322.png",
+    "notes/01_linux/networking.md",
+    "notes/01_linux/iptables.md",
+    "notes/01_linux/Teory.md",
+    "notes/02_networks/ssl-tls.md",
+    "notes/02_networks/encapsulation.md",
     "notes/18_eng/02_Vocab/basic-words.md",
+    "notes/19_math/1_school-base/powers-arithmetic-roots.md",
+    "notes/18_eng/00_Inbox/inbox.md",
     "notes/18_eng/01_Grammar/pronouns.md",
     "notes/18_eng/02_Vocab/verbs.md",
     "notes/18_eng/01_Grammar/tenses/Past Simple.md",
@@ -220,16 +232,7 @@
     "notes/18_eng/02_Vocab/it-termins.md",
     "notes/18_eng/Theory.md",
     "notes/19_math/syntax in obsidian.md",
-    "notes/19_math/Theory.md",
     "notes/18_eng/01_Grammar/tenses/Present Perfect.md",
-    "notes/18_eng/01_Grammar/tenses/Present Simple.md",
-    "notes/18_eng/01_Grammar/tenses-note.md",
-    "notes/02_networks/L3.md",
-    "notes/02_networks/Teory.md",
-    "notes/02_networks/encapsulation.md",
-    "notes/02_networks/dynamic-routing-protocols.md",
-    "notes/02_networks/linux.md",
-    "notes/02_networks/wireshark.md",
     "notes/19_math/4_probability-statistics-number-theory",
     "notes/19_math/3_linear-algebra&discret-math",
     "notes/19_math/2_math-analysis",
@@ -245,7 +248,6 @@
     "notes/18_eng/01_Grammar/tenses",
     "images/Pasted image 20261204191727.png",
     "images/Pasted image 20261204191119.png",
-    "images/Pasted image 20261204173225.png",
     "Вопросы админам 2 0 60c73919d6564d1e880f209921e7b84d",
     "notes/18_eng/00_Inbox",
     "notes/18_eng/03_Reading",
